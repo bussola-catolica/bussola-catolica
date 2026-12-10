@@ -1,0 +1,63 @@
+/* ===== PÁGINA DOS SANTOS ===== */
+.santo-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px;
+  margin: 40px 0;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  border-top: 4px solid #c9a84c;
+}
+
+.santo-card h2 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+  color: #1a1a2e;
+}
+
+.santo-header {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.santo-bio p {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.santo-frase {
+  margin-top: 28px;
+  background: #fdf8ec;
+  border-left: 4px solid #c9a84c;
+  padding: 24px 28px;
+  border-radius: 8px;
+}
+
+.santo-frase blockquote {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #2c2c2c;
+  line-height: 1.7;
+  margin: 0 0 10px;
+}
+
+.santo-frase .santo-autor {
+  font-size: 0.9rem;
+  color: #888;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .santo-card {
+    padding: 24px;
+  }
+
+  .santo-header {
+    flex-direction: column;
+    gap: 4px;
+  }
+}

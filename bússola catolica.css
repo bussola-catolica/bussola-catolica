@@ -1,0 +1,110 @@
+/* ===== PÁGINA DE ORAÇÕES ===== */
+
+.indice-oracoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.indice-oracoes a {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #1a1a2e;
+  color: #fff;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: background 0.3s;
+}
+
+.indice-oracoes a:hover {
+  background: #c9a84c;
+  color: #1a1a2e;
+}
+
+.oracao-box {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px;
+  margin: 40px 0;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  border-top: 4px solid #c9a84c;
+}
+
+.oracao-box h2 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+  color: #1a1a2e;
+}
+
+.oracao-box h3 {
+  font-size: 1.2rem;
+  margin: 28px 0 12px;
+  color: #333;
+}
+
+.oracao-intro {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.texto-oracao {
+  background: #fdf8ec;
+  border-left: 4px solid #c9a84c;
+  padding: 24px 28px;
+  border-radius: 8px;
+  font-style: italic;
+  line-height: 2;
+  font-size: 1.05rem;
+  color: #2c2c2c;
+  margin: 16px 0;
+}
+
+.passos-rosario {
+  padding-left: 20px;
+  line-height: 2.2;
+  font-size: 1rem;
+}
+
+.passos-rosario li strong {
+  color: #1a1a2e;
+}
+
+.tabela-misterios {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 0.92rem;
+}
+
+.tabela-misterios th,
+.tabela-misterios td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e0d5b8;
+}
+
+.tabela-misterios th {
+  background: #1a1a2e;
+  color: #fff;
+  font-weight: 600;
+}
+
+.tabela-misterios tr:nth-child(even) {
+  background: #fdf8ec;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .oracao-box {
+    padding: 24px;
+  }
+  .tabela-misterios {
+    display: block;
+    overflow-x: auto;
+  }
+}   
